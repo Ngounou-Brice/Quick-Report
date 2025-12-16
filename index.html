@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quick safety report</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="page">
+    <header class="page-header">
+      <h1>Quick safety report</h1>
+      <p>
+        Take 10 seconds to tell MOTUWA how this ride feels.
+        A short, clear <br>check-in to reassure you — and alert your trusted contacts if anything <br>changes.
+      </p>
+    </header>
+
+    <section class="content">
+      <!-- LEFT CARD -->
+      <div class="card">
+        <div class="tab-row">
+          <button class="tab inactive">Capture taxi &amp; driver</button>
+          <button class="tab active">Quick safety report</button>
+        </div>
+
+        <!-- STEP 1 -->
+        <div class="step">
+          <h2>Step 1 · How safe do you feel right now?</h2>
+          <p class="hint">
+            Choose the option that best matches your feeling.
+            You can update this anytime during the ride.
+          </p>
+
+          <div class="pill-row">
+            <span class="pill green">I feel safe</span>
+            <span class="pill yellow">Something feels off</span>
+            <span class="pill red">I feel unsafe</span>
+          </div>
+
+          <div class="fix" style="display: flex;"> 
+            <span style="color: black;" >safety scale</span>
+            <span class="scale-note">Green is calm, red is urgent</span>
+         </div>
+
+          <div class="scale">
+            <span class="scale-item ok">OK</span>
+            <span class="scale-item">2</span>
+            <span class="scale-item warning">3</span>
+            <span class="scale-item">4</span>
+            <span class="scale-item sos">SOS</span>
+          </div>
+
+         
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="step">
+          <h2>Step 2 · Quick yes / no safety checks</h2>
+          <p class="hint">
+            Answer a few short questions so MOTUWA can confirm that everything is going well.
+          </p>
+
+          <div class="two-col">
+            <div>
+              <label>Are you still on the expected route?</label>
+              <div class="pill-row">
+                <span class="pill green">Yes, looks normal</span>
+                <span class="pill gray">Not sure</span>
+              </div>
+              <br>
+              <label>Vehicle speed</label>
+              <div class="pill-row">
+                <span class="pill green">Feels safe</span>
+                <span class="pill yellow">Too fast / risky</span>
+              </div>
+            </div>
+
+            <div>
+              <label>Driver behavior</label>
+              <div class="pill-row">
+                <span class="pill green">Respectful &amp; calm</span>
+                <span class="pill yellow">Making me uncomfortable</span>
+              </div>
+
+              <label>Do you want extra attention?</label>
+              <div class="pill-row">
+                <span class="pill gray">Just monitoring</span>
+                <span class="pill yellow">Check in more often</span>
+              </div>
+            </div>
+          </div>
+          <div class="fix" style="display: flex;">
+            <label style="color: black;">Anything you want to note?</label>
+          <label style="font-weight: 100;">Optional · 1 sentence is enough</label>
+        </div>
+          
+          <textarea
+            class = note-input
+            placeholder='E.g. "Taxi took a different route" or "Another passenger made a comment"'>
+        </textarea>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="step">
+          <h2>Step 3 · What should happen after this check?</h2>
+          <p class="hint">
+            Choose how MOTUWA updates your emergency contacts over the next few minutes.
+          </p>
+
+          <div class="three-col">
+            <div class="option">
+              <strong>All good</strong>
+              <span>Mark ride as calm and continue silent monitoring.</span>
+            </div>
+            <div class="option">
+              <strong>Watch closely</strong>
+              <span>Keep alerts on and tighten checks every 10 mins.</span>
+            </div>
+            <div class="option">
+              <strong>Alert my people</strong>
+              <span>Send a caution update with your latest location.</span>
+            </div>
+          </div>
+
+          <div class="toggle-row">
+            <span class="pill green">✓ Keep sending my live location every 10 minutes</span>
+            <span class="pill gray">Pause updates once I arrive safely</span>
+          </div>
+        </div>
+
+        <div class="side-page">
+          <div>
+            <strong>Your safety snapshot is ready.</strong>
+            <p>
+              We turn this quick check into a simple safety report your trusted
+              contacts can see if anything changes.
+            </p>
+          </div>
+
+          <div class="actions">
+            <button class="btn secondary" style="border: 1px solid gray; ">Skip for now</button>
+            <button class="btn primary">Send quick safety report</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT INFO PANEL -->
+      <aside class="info">
+        <div class="back"><span class="badge">● <span style="color: #ffffff;">Reassurance in under 30 seconds</span></span></div>
+
+        <h3>A calm safety check, not an alarm</h3>
+        <p>
+          Quick reports are designed to help you notice how you feel,
+          capture the moment, and quietly keep your support system informed.
+        </p>
+
+        <ul>
+          <li><strong>Check-in only:</strong> Use this when everything seems fine but you still want MOTUWA watching over you.</li>
+          <li><strong>Soft alerts:</strong> If you choose “Watch closely” or “Alert my people”, your contacts get a gentle update, not a panic message.</li>
+          <li><strong>Full control:</strong> You decide when monitoring ends. You can send another quick report at any time.</li>
+        </ul>
+
+        <div class="info-box">
+          If you ever feel in immediate danger, you can trigger the full emergency
+          alert from the app for instant, high-priority help.
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <span>Average check-in time</span><br>
+            <strong style="color: #fde047;">18 seconds</strong>
+          </div>
+          <div class="stat">
+            <span >Riders feel safer</span><br>
+            <strong style="color: #fde047;">9 / 10</strong>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
